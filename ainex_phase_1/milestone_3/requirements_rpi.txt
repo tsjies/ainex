@@ -1,0 +1,33 @@
+# Requirements for Ainex Policy Deployment on Raspberry Pi
+# 
+# Install with: pip install -r requirements_rpi.txt
+#
+# Note: Some packages (RPi.GPIO, icm20948) require specific hardware
+# and may need to be installed separately on the robot.
+
+# Core dependencies
+numpy>=1.21.0
+
+# ONNX Runtime for efficient inference (CPU version for RPi)
+onnxruntime>=1.15.0
+
+# For TorchScript models (optional, heavier than ONNX)
+# torch>=2.0.0  # Uncomment if using TorchScript
+
+# I2C and GPIO access (should be pre-installed on Raspberry Pi OS)
+# RPi.GPIO>=0.7.0
+# smbus2>=0.4.0
+
+# ICM20948 IMU driver
+# icm20948>=1.0.0  # Install from: pip install icm20948
+
+# Serial communication for servos
+pyserial>=3.5
+
+# Optional: for remote monitoring/control
+# flask>=2.0.0
+# flask-socketio>=5.0.0
+
+
+
+

@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+# Logs
+*.log
+# Videos
+*.
+# Models
+*.pt
+*.onnx
+*.h5
+*.hdf5
+*.pth
+*.pkl
+*.ptl
+*.ptz
+*.ptx
+*.ptz
+*.ptx
+# Isaac Lab folder
+IsaacLab/
+# Original code ainex
+old/
+
